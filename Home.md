@@ -50,6 +50,8 @@ Kunstzeal's integral part is the pre-trained CNN model. It is used to accurately
 - FullyConnected_2 (256 input; 256 output)
 - FullyConnected_3 (256 input; 5 output)
 
+![architecture](https://files.catbox.moe/1mpc1w.png)
+
 Dataset composed of 3110 spectrograms with 622 per class (FLAC, V0, 320K, 192K, 128K). The dataset was randomly split to 80% training data and 20% testing data. The training parameters are as follows:
 - Epochs = 100
 - Batch Size = 32
@@ -62,6 +64,8 @@ The accuracy of the current model (D1.pt) are:
 - 320K: 115/118 = 97.46%
 - 192K: 129/131 = 98.47%
 - 128K: 140/140 = 100%
+
+![confusionMatrix](https://files.catbox.moe/88yd3k.png)
 
 ## Downloadables and Miscellaneous Files
 ### Datasets
