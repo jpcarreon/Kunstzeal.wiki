@@ -21,7 +21,9 @@ The architecture to train can be changed in [lines 34-35](https://github.com/jpc
 
 ### UI
 To run the Kunstzeal UI, download `D1.pt` from the [trained models section](#trained-models) and place it in `src/ui`.
+
 Run the commands:
+
 `cd src/ui/`
 
 `python3 main.py`
