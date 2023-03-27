@@ -20,8 +20,8 @@ Training parameters can be edited from [lines 12-15](https://github.com/jpcarreo
 The architecture to train can be changed in [lines 34-35](https://github.com/jpcarreon/Kunstzeal/blob/master/src/cnn/cnn.py#L34-L35).
 
 ### UI
-To run the Kunstzeal UI, run the commands:
-
+To run the Kunstzeal UI, download `D1.pt` from the [trained models section](#trained-models) and place it in `src/ui`.
+Run the commands:
 `cd src/ui/`
 
 `python3 main.py`
