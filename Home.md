@@ -11,13 +11,13 @@ Install pip requirements by using the command:
 ### CNN
 To train and test the CNN, run the commands:
 
-`cd src/cnn/`
+`cd src/`
 
 `python3 cnn.py`
 
-Training parameters can be edited from [lines 12-15](https://github.com/jpcarreon/Kunstzeal/blob/master/src/cnn/cnn.py#L12-L15).
+Training parameters can be edited from [lines 28-40](https://github.com/jpcarreon/Kunstzeal/blob/master/src/cnn.py#L28-L40).
 
-The architecture to train can be changed in [lines 34-35](https://github.com/jpcarreon/Kunstzeal/blob/master/src/cnn/cnn.py#L34-L35).
+The architecture to train can be changed in [lines 56-58](https://github.com/jpcarreon/Kunstzeal/blob/master/src/cnn.py#L56-L58).
 
 ### UI
 To run the Kunstzeal UI, download `D1.pt` from the [trained models section](#trained-models) and place it in `src/ui`.
